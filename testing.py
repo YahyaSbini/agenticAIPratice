@@ -9,3 +9,4 @@ class User(BaseModel):
 user1 = User(name='yahya',age=26)
 print(user1)
 print(user1.dict())
+#rdfgsaedr
